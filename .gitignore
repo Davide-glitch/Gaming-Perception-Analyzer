@@ -1,0 +1,24 @@
+# Sensitive configuration files
+.env
+
+# Large datasets (excluded from repository to prevent exceeding GitHub size limits)
+*.csv
+processed_gaming_data.csv
+
+# Python byte-code and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+ml_env/
+venv/
+env/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
